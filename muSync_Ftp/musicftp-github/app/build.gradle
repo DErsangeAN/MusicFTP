@@ -1,0 +1,20 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "ro.sundean.musicftp"
+    compileSdk 35
+
+    lint {
+        checkReleaseBuilds false
+    }
+
+    defaultConfig {
+        applicationId "ro.sundean.musicftp"
+        minSdk 24
+        targetSdk 28
+        versionCode 1
+        versionName "1.0"
+    }
+}
